@@ -1,4 +1,19 @@
-# [2.10.0](https://github.com/lidofinance/alertmanager-discord/compare/2.9.1...2.10.0) (2026-11-12)
+# [2.11.0](https://github.com/lidofinance/alertmanager-discord/compare/2.10.0...2.11.0) (2026-12-18)
+
+
+### Bug Fixes
+
+* **VROOM-754:** koa 2.16.4 for CVE-2025-25200 ([e71ca57](https://github.com/lidofinance/alertmanager-discord/commit/e71ca57cb387f081569546e930a4e99c5ae93abb))
+* **VROOM-790:** drop npm from the runtime image to clear the cross-spawn CRITICAL ([dffd3ff](https://github.com/lidofinance/alertmanager-discord/commit/dffd3ff7b3e18a90872f8f79e7ce565f16fa7983))
+
+
+### Features
+
+* **VROOM-785:** metrics, readiness and log masking ([7e87480](https://github.com/lidofinance/alertmanager-discord/commit/7e8748014e6d8af038002d62fe6d7d8dae8f5768))
+
+
+
+# [2.10.0](https://github.com/lidofinance/alertmanager-discord/compare/2.9.1...2.10.0) (2026-11-13)
 
 
 ### Bug Fixes
@@ -107,16 +122,6 @@
 
 * simplify default templating ([ea8a4ee](https://github.com/lidofinance/alertmanager-discord/commit/ea8a4ee5e08f0e27966667e048615389da246038))
 * support templating for title and description ([99c2ead](https://github.com/lidofinance/alertmanager-discord/commit/99c2eadd9884e6d2cb33b905320fdc0970971c5e))
-
-
-
-# [2.2.0](https://github.com/lidofinance/alertmanager-discord/compare/2.1.3...2.2.0) (2022-09-26)
-
-
-### Features
-
-* allow mentions to send ([819647c](https://github.com/lidofinance/alertmanager-discord/commit/819647c6c2d0e3d6a9a4be9a4a38629ffe417053))
-* send alerts separately with its own mentions ([16599d2](https://github.com/lidofinance/alertmanager-discord/commit/16599d21344f11c3e56b6e4e7807d554b1b26abe))
 
 
 
